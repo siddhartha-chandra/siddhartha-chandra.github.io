@@ -27,14 +27,15 @@ layout: default
         <span class="sculpture-coordinate coordinate-bottom">An exploration of connected thinking</span>
       </div>
       <figure class="portrait-node">
-        <svg class="portrait-connection" viewBox="0 0 70 50" fill="none" aria-hidden="true"><path d="M1 49 63 7" stroke="currentColor"/><circle cx="64" cy="6" r="3" fill="currentColor"/></svg>
         <div class="portrait-image">
+          <svg class="portrait-frame" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+            <circle class="portrait-backing" cx="100" cy="100" r="95" fill="var(--paper)"/>
+            <circle class="portrait-orbit" cx="100" cy="100" r="95" pathLength="1" stroke="currentColor"/>
+            <g fill="currentColor"><circle cx="187.8" cy="63.6" r="2.6"/><circle cx="187.8" cy="136.4" r="2.6"/><circle cx="136.4" cy="187.8" r="2.6"/><circle cx="63.6" cy="187.8" r="2.6"/><circle cx="12.2" cy="136.4" r="2.6"/><circle cx="12.2" cy="63.6" r="2.6"/><circle cx="63.6" cy="12.2" r="2.6"/><circle cx="136.4" cy="12.2" r="2.6"/></g>
+          </svg>
+          <svg class="portrait-connection" viewBox="0 0 84 44" fill="none" aria-hidden="true"><path d="M0 36 76 6" stroke="currentColor" stroke-dasharray="2 3"/><circle cx="77" cy="5.5" r="3" fill="currentColor"/></svg>
           <img src="{{ '/assets/img/portrait-home.webp' | relative_url }}" alt="Siddhartha Chandra" width="640" height="640" fetchpriority="high">
           <canvas class="portrait-dots" width="640" height="640" aria-hidden="true" hidden></canvas>
-          <svg class="portrait-frame" viewBox="0 0 200 200" fill="none" aria-hidden="true">
-            <polygon points="54,4 146,4 196,54 196,146 146,196 54,196 4,146 4,54" pathLength="1" stroke="currentColor"/>
-            <g fill="currentColor"><circle cx="54" cy="4" r="3"/><circle cx="146" cy="4" r="3"/><circle cx="196" cy="54" r="3"/><circle cx="196" cy="146" r="3"/><circle cx="146" cy="196" r="3"/><circle cx="54" cy="196" r="3"/><circle cx="4" cy="146" r="3"/><circle cx="4" cy="54" r="3"/></g>
-          </svg>
         </div>
         <figcaption><span>The person<br>behind the dots.</span><button class="portrait-replay icon-button" type="button" aria-label="Replay portrait from dots to photo" title="Replay dots-to-photo reveal" hidden><span aria-hidden="true">↻</span></button></figcaption>
       </figure>
