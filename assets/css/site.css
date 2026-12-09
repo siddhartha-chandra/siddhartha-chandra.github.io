@@ -210,13 +210,8 @@ h1 span { color: var(--accent); }
 .project-card .project-icon.tanpura-icon { border-color: var(--accent); }
 .tanpura-logo { display: block; color: var(--accent); }
 .tanpura-icon .tanpura-logo { width: 80%; height: auto; }
-.tanpura-note { opacity: .75; }
-@media (prefers-reduced-motion: no-preference) {
-  .featured-project:is(:hover, :focus-visible) .tanpura-note,
-  .project-card:is(:hover, :focus-within) .tanpura-note { animation: tanpura-rise 1.9s ease-out; }
-  .featured-project:is(:hover, :focus-visible) .tanpura-note--high,
-  .project-card:is(:hover, :focus-within) .tanpura-note--high { animation-delay: .22s; }
-}
+.tanpura-note { opacity: .75; animation: tanpura-rise 3s ease-in-out infinite; }
+.tanpura-note--high { animation-delay: -.85s; }
 @keyframes tanpura-rise {
   0%, 100% { opacity: .75; transform: translate(0, 0); }
   40% { opacity: 1; transform: translate(3px, -6px); }
@@ -400,4 +395,5 @@ h1 span { color: var(--accent); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
   .featured-project:hover .cube-art svg { transform: rotate(-8deg); }
+  .tanpura-note { animation: none; }
 }
