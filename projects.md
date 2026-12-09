@@ -17,5 +17,6 @@ description: Selected software systems, machine learning engineering, and algori
   <h2 id="featured-projects">Featured</h2>
   <div class="project-showcase">
     {% include project-rubik.html heading="h3" %}
+    {% include project-riti-riyaaz.html %}
   </div>
 </section>
