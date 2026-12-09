@@ -1,18 +1,23 @@
 {% assign app_url = "https://riti-riyaaz-production.up.railway.app" %}
-<article class="project-card">
-  <div class="project-body">
-    <h3 class="project-title">
-      <a href="{{ app_url }}" target="_blank" rel="noopener noreferrer">
-        Riti-Riyaaz
-        <svg class="icon-external" width="13" height="13" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-          <path d="M3.5 2.5h6v6M9.2 2.8L2.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-    </h3>
-    <p class="project-subtitle">Hindustani classical music practice</p>
-    <p class="project-desc">
-      A web app for learning and practicing Hindustani classical music. Explore raagas and thaats, train your ear with tabla rhythms, and practice swar patterns and vocal pitch with a tanpura drone and optional swarmandal.
-    </p>
+<article id="riti-riyaaz" class="project-card">
+  <div class="project-main">
+    <div class="project-icon tanpura-icon">
+      {% include tanpura-logo.html %}
+    </div>
+    <div class="project-body">
+      <h3 class="project-title">
+        <a href="{{ app_url }}" target="_blank" rel="noopener noreferrer">
+          Riti-Riyaaz
+          <svg class="icon-external" width="13" height="13" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3.5 2.5h6v6M9.2 2.8L2.5 9.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </h3>
+      <p class="project-subtitle">Hindustani classical music practice</p>
+      <p class="project-desc">
+        A web app for learning and practicing Hindustani classical music. Explore raagas and thaats, train your ear with tabla rhythms, and practice swar patterns and vocal pitch with a tanpura drone and optional swarmandal.
+      </p>
+    </div>
   </div>
 
   <div class="project-footer">
